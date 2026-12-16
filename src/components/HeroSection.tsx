@@ -6,8 +6,9 @@ import {
   SET_LANGUAGES,
 } from '../data/bookingData';
 import { StudioImage } from './StudioImage';
+import heroTraktorImg from '../assets/images/hero_traktor_s2_1797459662686.jpg';
 
-const HERO_IMAGE_URL = '/src/assets/images/hero_traktor_s2_1797459662686.jpg';
+const HERO_IMAGE_URL = heroTraktorImg;
 
 export function HeroSection() {
   return (

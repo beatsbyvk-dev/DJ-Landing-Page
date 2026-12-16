@@ -1,7 +1,8 @@
 import { ListMusic, Speaker } from 'lucide-react';
 import { StudioImage } from './StudioImage';
+import mackieSetupImg from '../assets/images/setup_mackie_16ch_1797459663474.jpg';
 
-const RIG_IMAGE_URL = '/src/assets/images/setup_mackie_16ch_1797459663474.jpg';
+const RIG_IMAGE_URL = mackieSetupImg;
 
 export function RigSetupSection() {
   return (
