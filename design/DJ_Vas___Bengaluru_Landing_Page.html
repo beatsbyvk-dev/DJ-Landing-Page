@@ -1,0 +1,698 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Vas — Open-Format DJ in Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="37d032708d304efb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#F59E0B',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#623C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#825100',
+        'light-on-tertiary-container': '#FFCB8F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#825100',
+        'dark-on-tertiary-container': '#FFCB8F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Outfit:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes eqPulse {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar-active {
+      animation: eqPulse 0.7s ease-in-out infinite;
+      transform-origin: bottom;
+    }
+    .eq-bar-active:nth-child(2) { animation-delay: 0.15s; }
+    .eq-bar-active:nth-child(3) { animation-delay: 0.3s; }
+    .eq-bar-active:nth-child(4) { animation-delay: 0.1s; }
+    @media (prefers-reduced-motion: reduce) {
+      .eq-bar-active { animation: none; transform: scaleY(0.7); }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary font-headline text-title-md">V</span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none">DJ Vas</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant">BENGALURU · IN</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#event-formats" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Event Formats</a>
+          <a href="#rig-setup" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Rig &amp; Setup</a>
+          <a href="#quote-request" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#quote-request" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md md:px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Get a Quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg pt-section pb-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+              <span class="font-mono text-mono-md text-light-on-surface">OPEN FOR BENGALURU BOOKINGS</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Open-format sets built for Bengaluru nights.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">From small birthday and family parties to corporate mixers and club nights, DJ Vas plays live on a Traktor S2 &amp; Mackie 16-channel setup at reasonable prices. Call or message directly to get a quotation for your date.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="tel:+919945196784" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call +91 99451 96784</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#quote-request" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Request a Quotation</span>
+              </a>
+            </div>
+
+            <!-- Bengaluru Coverage & Languages Bar -->
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <span class="font-mono text-mono-md text-light-on-surface-variant">BENGALURU:</span>
+                <span class="font-label text-label-md text-light-on-surface">Indiranagar</span>
+                <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                <span class="font-label text-label-md text-light-on-surface">Koramangala</span>
+                <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                <span class="font-label text-label-md text-light-on-surface">MG Road</span>
+                <span class="text-light-on-surface-variant" aria-hidden="true">·</span>
+                <span class="font-label text-label-md text-light-on-surface">Whitefield &amp; Devanahalli</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <span class="font-mono text-mono-md text-light-on-surface-variant">SETS IN:</span>
+                <span class="font-label text-label-md text-light-on-surface">Hindi · Kannada · Tamil · Telugu · English</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Studio Visual -->
+          <div class="lg:col-span-5">
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_GeL93UKYhO6-eSwiCI2aAHTlm7iVPRvK8ZRgASRFZhHoN9gHTsQWBtbHJk8iEw1sXh889v4NXhwx34_D19l3e2tJ5Z-1wW8Km2rZJXHqEaYw0k_VbocSwvYi2rjutHArhPg-mG01gOGZUW2Bp_X9ZMSMNbegFJ_0hPMwhW84fA3dWzKfdu8zZbQhK4zLqExojjstO12Z0MJoRZ-M9CynNYLTeBL5NWyihw8gfFzh5wwXHiTxmaZ9lg" alt="Traktor S2 DJ controller and studio headphones on a sunlit Bengaluru studio table" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="8aee9c02dd77d350===../../images/hero_traktor_s2.jpg">
+              <div class="flex items-center justify-between gap-gutter-md px-gutter-xs">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-light-on-surface">Traktor S2 + Mackie 16-Ch</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Small to large parties · Reasonable prices</span>
+                </div>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums">DIRECT BOOKING</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Formats -->
+      <section id="event-formats" class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Tailored for every room in Bengaluru.</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Select an event format below to pre-fill your booking quote with the right set pacing and setup notes.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Format 1 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-event-select="Weddings &amp; Sangeets" class="h-full flex flex-col justify-between gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm cursor-pointer transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Weddings &amp; Sangeets</h3>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+                Choreographed entry cues, cocktail warm-ups, and multi-generational sangeet floor-fillers.
+              </p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">3–6 HR SETS</span>
+          </div>
+
+          <!-- Format 2 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-event-select="Clubs &amp; Nightlife" class="h-full flex flex-col justify-between gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm cursor-pointer transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Clubs &amp; Nightlife</h3>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+                Tight warm-up or peak-hour sets for brewpubs, rooftops, and club nights across the city.
+              </p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">2–4 HR SETS</span>
+          </div>
+
+          <!-- Format 3 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-event-select="Corporate &amp; Brand Events" class="h-full flex flex-col justify-between gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm cursor-pointer transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Corporate &amp; Brand</h3>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+                Product launches, tech offsites, and networking mixers with polished volume control.
+              </p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">2–5 HR SETS</span>
+          </div>
+
+          <!-- Format 4 -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" data-event-select="Private House Party" class="h-full flex flex-col justify-between gap-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm cursor-pointer transition-colors duration-state-change hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Private Parties</h3>
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+                Milestone birthdays, villa weekends, and terrace gatherings with your custom tracklist.
+              </p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">3–5 HR SETS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rig & Starter Advantage -->
+      <section id="rig-setup" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrANecqjAohKPXGtfRGDuaI813WRzRc_hT1jkYQuRQxPy6xU2ftlIz7ZxpY8r0ZinW4aDo9_lXlJPP9zZloE_O6AYrIjOcekLFgSQjUa-37R7dmSaJx_o3_DVxejsdWMTXzKg5qdxhC-f2z2GjnRH0JsUdtQw_h295JmEtaoX3Sl4LHNNFNzud8twtDUFK7EFYIICQesewPhauqh6lQYk1KPe-PTjR0nRAIFxO_EuYIOAtff6DzVyvRJdbHCTA" alt="Mackie 16-channel analog audio mixing console on a studio table" class="w-full aspect-video object-cover rounded" data-stitch-original-src="b1167aa20ce4adb2===../../images/setup_mackie_16ch.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-md text-light-primary">NEW SEASON · COMPACT RIG</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Prepared like a headliner, priced for a debut season.</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Starting out means every booking matters more. You get full attention to your playlist, early soundcheck arrival, and direct pricing with zero agency markup.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">speaker</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Traktor S2 + Mackie 16-Ch</h3>
+                </header>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Traktor Kontrol S2 paired with a 16-channel Mackie mixer for crisp routing, live mics, and clean venue handoffs.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">queue_music</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1-on-1 Music Brief</h3>
+                </header>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Share your must-play tracks and do-not-play list ahead of the event.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking Quote Request -->
+      <section id="quote-request" class="max-w-7xl mx-auto px-gutter-lg py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Vibe Chips & Direct Promise -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-md text-light-primary">BOOKING INQUIRY</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Request a booking quote.</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Tell DJ Vas about your date, venue area in Bengaluru, and the energy you want. You will receive a clear quote and availability confirmation within 12 hours.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface">Tap vibes to include in your quote:</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm" id="vibe-chip-group">
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-vibe-chip="Afro-House" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-md">Afro-House</span>
+                </button>
+
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-vibe-chip="Bollywood &amp; Commercial" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-md">Bollywood &amp; Commercial</span>
+                </button>
+
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-vibe-chip="Hip-Hop &amp; R&amp;B" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-md">Hip-Hop &amp; R&amp;B</span>
+                </button>
+
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-vibe-chip="Melodic Techno" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-md">Melodic Techno</span>
+                </button>
+
+                <!-- COMPONENT: chip-filter -->
+                <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="false" data-vibe-chip="Retro &amp; 90s" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-sm font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-md">Retro &amp; 90s</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-light-on-surface">Contact directly for a quotation</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-balance">
+                  Call or WhatsApp with your event date, Bengaluru area, and party size for a quick quote at reasonable prices.
+                </p>
+              </div>
+              <div class="pt-gutter-xs border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">call</span>
+                  <a href="tel:+919945196784" class="font-mono text-mono-md text-light-primary hover:underline">+91 99451 96784</a>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">mail</span>
+                  <a href="mailto:vionproto@gmail.com" class="font-mono text-mono-md text-light-primary hover:underline">vionproto@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Quote Form -->
+          <div class="lg:col-span-7">
+            <form id="booking-quote-form" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Your name</span>
+                  <input id="quote-name" type="text" required placeholder="e.g. Ananya Rao" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email or WhatsApp</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">mail</span>
+                    <input id="quote-contact" type="text" required placeholder="ananya@studio.in or +91 98..." class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface">Event type</span>
+                  <select id="quote-event-type" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Weddings &amp; Sangeets">Weddings &amp; Sangeets</option>
+                    <option value="Clubs &amp; Nightlife">Clubs &amp; Nightlife</option>
+                    <option value="Corporate &amp; Brand Events">Corporate &amp; Brand Events</option>
+                    <option value="Private House Party">Private House Party</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface">Event date</span>
+                  <input id="quote-date" type="date" required class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Bengaluru area or venue</span>
+                  <input id="quote-venue" type="text" placeholder="e.g. Indiranagar 100ft Rd" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Estimated guest count</span>
+                  <input id="quote-guests" type="number" min="10" placeholder="e.g. 120" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary tabular-nums">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Music vibe &amp; setup notes</span>
+                <textarea id="quote-notes" rows="3" placeholder="Share preferred genres, set duration, or whether PA speakers are needed..." class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Direct inquiry · No agency fees</span>
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg">Request a Booking Quote</span>
+                </button>
+              </div>
+
+              <!-- Confirmation Banner -->
+              <div id="quote-confirmation" hidden class="rounded-md bg-light-surface-container-low border border-light-primary p-gutter-md flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-light-on-surface">Quote request received for DJ Vas</span>
+                  <p id="quote-confirmation-detail" class="font-body text-body-sm text-light-on-surface-variant"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-light-on-surface">DJ Vas</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Exclusive for Bengaluru · Hindi · Kannada · Tamil · Telugu · English</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:+919945196784" class="font-mono text-mono-md text-light-primary hover:underline">+91 99451 96784</a>
+          <a href="mailto:vionproto@gmail.com" class="font-mono text-mono-md text-light-primary hover:underline">vionproto@gmail.com</a>
+          <a href="#event-formats" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Event Formats</a>
+          <a href="#quote-request" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Request a Quote</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var activeMix = null;
+      var mixTimer = null;
+      var seconds = 0;
+
+      var playerBanner = document.getElementById('active-player-banner');
+      var playerLabel = document.getElementById('active-player-label');
+      var mixButtons = document.querySelectorAll('[data-mix-btn]');
+
+      function formatTime(sec) {
+        var m = String(Math.floor(sec / 60)).padStart(2, '0');
+        var s = String(sec % 60).padStart(2, '0');
+        return m + ':' + s;
+      }
+
+      mixButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mixName = btn.getAttribute('data-mix-btn');
+          var icon = btn.querySelector('.material-symbols-outlined');
+          var label = btn.querySelector('[data-design-text-token]');
+
+          if (activeMix === mixName) {
+            clearInterval(mixTimer);
+            activeMix = null;
+            icon.textContent = 'play_arrow';
+            label.textContent = 'Preview 30s Mix';
+            playerBanner.classList.add('hidden');
+            playerBanner.classList.remove('flex');
+            return;
+          }
+
+          mixButtons.forEach(function (other) {
+            other.querySelector('.material-symbols-outlined').textContent = 'play_arrow';
+            other.querySelector('[data-design-text-token]').textContent = 'Preview 30s Mix';
+          });
+
+          clearInterval(mixTimer);
+          activeMix = mixName;
+          seconds = 0;
+          icon.textContent = 'pause';
+          label.textContent = 'Pause Preview';
+          playerBanner.classList.remove('hidden');
+          playerBanner.classList.add('flex');
+          playerLabel.textContent = 'PLAYING: ' + mixName.toUpperCase() + ' · 00:00';
+
+          mixTimer = setInterval(function () {
+            seconds += 1;
+            if (seconds > 30) {
+              clearInterval(mixTimer);
+              activeMix = null;
+              icon.textContent = 'play_arrow';
+              label.textContent = 'Preview 30s Mix';
+              playerBanner.classList.add('hidden');
+              playerBanner.classList.remove('flex');
+              return;
+            }
+            playerLabel.textContent = 'PLAYING: ' + mixName.toUpperCase() + ' · ' + formatTime(seconds);
+          }, 1000);
+        });
+      });
+
+      var selectedVibes = new Set();
+      var notesField = document.getElementById('quote-notes');
+      var vibeChips = document.querySelectorAll('[data-vibe-chip]');
+
+      function syncVibeNotes() {
+        var list = Array.from(selectedVibes);
+        if (list.length > 0 && (!notesField.value || notesField.value.indexOf('Requested vibes:') === 0)) {
+          notesField.value = 'Requested vibes: ' + list.join(', ') + '.';
+        }
+      }
+
+      function setChipState(chip, active) {
+        chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+        if (active) {
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+        } else {
+          chip.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          chip.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+        }
+      }
+
+      vibeChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var vibe = chip.getAttribute('data-vibe-chip');
+          var isPressed = chip.getAttribute('aria-pressed') === 'true';
+          if (isPressed) {
+            selectedVibes.delete(vibe);
+            setChipState(chip, false);
+          } else {
+            selectedVibes.add(vibe);
+            setChipState(chip, true);
+          }
+          syncVibeNotes();
+        });
+      });
+
+      document.querySelectorAll('[data-add-vibe]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var vibe = btn.getAttribute('data-add-vibe');
+          selectedVibes.add(vibe);
+          vibeChips.forEach(function (chip) {
+            if (chip.getAttribute('data-vibe-chip') === vibe) {
+              setChipState(chip, true);
+            }
+          });
+          syncVibeNotes();
+          document.getElementById('quote-request').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      var eventSelect = document.getElementById('quote-event-type');
+      document.querySelectorAll('[data-event-select]').forEach(function (card) {
+        function handleSelect() {
+          var type = card.getAttribute('data-event-select');
+          eventSelect.value = type;
+          document.getElementById('quote-request').scrollIntoView({ behavior: 'smooth' });
+        }
+        card.addEventListener('click', handleSelect);
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            handleSelect();
+          }
+        });
+      });
+
+      var quoteForm = document.getElementById('booking-quote-form');
+      var confirmation = document.getElementById('quote-confirmation');
+      var confirmationDetail = document.getElementById('quote-confirmation-detail');
+
+      quoteForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('quote-name').value.trim();
+        var eventType = eventSelect.value;
+        var date = document.getElementById('quote-date').value || 'your selected date';
+        var venue = document.getElementById('quote-venue').value.trim() || 'Bengaluru';
+        confirmationDetail.textContent = 'Thanks ' + name + ' — DJ Vas will send a tailored ' + eventType + ' quote for ' + venue + ' (' + date + ') within 12 hours.';
+        confirmation.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

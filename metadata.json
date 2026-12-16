@@ -1,0 +1,6 @@
+{
+  "name": "DJ Vas — Bengaluru",
+  "description": "Open-format DJ sets in Bengaluru for weddings, clubs, corporate mixers, and private parties on a Traktor S2 & Mackie 16-channel setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
